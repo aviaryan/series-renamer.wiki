@@ -3,7 +3,7 @@ Welcome to the series-renamer wiki! This page provides some documentation on how
 * [Getting started](#basics)
 * [Season and Episode Numbers](#season-and-episode-numbers)
 * [Config.json](#configjson)
-* [Examples](http://aviaryan.in/series-renamer/examples/index.html)
+* [Example logs](http://aviaryan.in/series-renamer/examples/index.html)
 
 
 ## Basics
@@ -24,7 +24,7 @@ series-renamer
 
 ## Season and Episode Numbers
 
-The Season and Episode numbers are the base of Series Renamer. It scans through the file names and extracts the numbers which it thinks can be season number or episode number. 
+The Season and Episode numbers are the basis of Series Renamer. It scans through the file names and extracts the numbers which it thinks can be season number or episode number. 
 When in the user confirmation phase, it displays the detected season and episode number and gives option to the user to change it if need. 
 
 For changing season number, use option 1 whereas for episode number, use 2.
@@ -37,7 +37,7 @@ When changing season number, you can put these types of values.
 
 When changing episode number, you can put these types of values.
 
-* `N` where `N` is a positive/zero number - Changes the episode number to the `N`th item in array i.e. changes episode index to `N`. This index will be remembered for future episodes. Here also index starts from 0.
+* `N` where `N` is a positive/zero number - Changes the episode number to the `N`th item **in array** i.e. changes episode index to `N`. This index will be remembered for future episodes. Here also index starts from 0.
 
 In case of season and episode numbers, any custom change made by the user (by pressing 1 or 2) is remembered by the script and used for future episodes. But when the number of 
 array items is equal to 1, then season number is set to `#N` or 0 and episode number is set to *array[0]*.
